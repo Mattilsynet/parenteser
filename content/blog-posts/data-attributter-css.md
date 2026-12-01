@@ -21,7 +21,8 @@ designsystem kan det ikke ha med seg endringer du ikke kan opte ut av. Unike
 klassenavn er nødvendig av samme grunn. Her er det flere veier i mål.
 
 Det å basere alle selectors på `class`-attributtet derimot, er ikke et like
-tidløst råd. Det lærte jeg da Eirik Backer kom til Mattilsynet for å lage
+tidløst råd. Det lærte jeg da [Eirik
+Backer](https://no.linkedin.com/in/eirikbacker) kom til Mattilsynet for å lage
 designsystem.
 
 Før jeg traff Eirik ville jeg ha laget en knapp på denne måten:
