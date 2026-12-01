@@ -24,8 +24,7 @@ Vel, det viser seg at god arkitektur ikke blir til på det nivået som en
 systemarkitekt tegner den. Den samme arkitekturtegningen kan fargelegges med noe
 kluss, eller med de vakreste nyanser og sjatteringer.
 
-Virkelig god arkitektur oppstår ikke i diagrammer, men drives frem av hundrevis
-av små valg i koden.
+Virkelig god arkitektur drives frem av hundrevis av små valg i koden.
 
 - Vi unngår å løse samme problem på forskjellige måter
 - Vi vet hvilke abstraksjoner som venter på et eksempel eller to til før vi gjør
@@ -33,8 +32,8 @@ av små valg i koden.
 - Vi innfører nye [håndfaste konsepter](/handfaste-konsepter/) ved behov
 - Vi holder kvaliteten oppe over tid ved å [rydde mens vi jobber](/refaktorering/)
 
-Disse beslutningene tas ikke én gang, men kontinuerlig, av folk som står midt i
-problemet.
+Dette er beslutninger som tas gang på gang, på løpende bånd. Av folk som står
+midt i problemet.
 
 Allikevel står folk nå i kø for å bli løsningsarkitekter med en armé av
-kodeagenter som fargelegger bokser.
+kodeagenter som fargelegger bokser. Forstå det den som kan.
