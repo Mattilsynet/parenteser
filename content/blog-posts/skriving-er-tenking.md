@@ -64,5 +64,5 @@ beskjeder fra linje 372 og 373.
 tenke](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1219945/full).
 Gir vi fra oss skrivinga sparer vi oss til fant. Vi mister viktig friksjon som
 hjelper oss å lage bedre systemer, og vi går glipp av viktige signaler om både
-funksjonalitet, kvalitet og arkitektur. Det er ikke mulig å være en god og
-påskrudd systemutvikler uten å ha henda i koden.
+funksjonalitet, kvalitet og arkitektur. Å ha henda i koden holder deg skarp og
+påskrudd.
