@@ -206,7 +206,7 @@ jobs:
         with:
           channel-id: C06192XRMNW
           message-id: ${{ needs.configure.outputs.slack-message }}
-          text: ":banana: Ferdig og godt fornøyd"
+          text: ":banana: Ferdig og godt fornøyd: https://parenteser.mattilsynet.io/"
           bot-icon: "${{ env.BOT_ICON }}"
           bot-name: "${{ env.BOT_NAME }}"
 
